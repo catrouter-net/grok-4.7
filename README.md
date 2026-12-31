@@ -176,3 +176,13 @@ A：自建只适合有专职运维的团队，线路、扩容、故障切换、�
 
 全部模型索引见 [CatRouter 模型导航](https://catrouter-net.github.io/catrouter-hub/)，官方站点 [https://catrouter.net](https://catrouter.net)。
 
+<!-- catrouter-seo:start -->
+---
+
+## CatRouter 站内导航
+
+- 模型详情页：https://catrouter-net.github.io/catrouter-hub/models/grok-4.7/
+- 同系列仓库：[Gemini 3.8 Flash](https://github.com/catrouter-net/gemini-3.8-flash) · [Grok 4.5](https://github.com/catrouter-net/grok-4.5) · [Gemini 4 Argon](https://github.com/catrouter-net/gemini-4)
+- 价格测算：https://catrouter-net.github.io/catrouter-hub/price/ ｜ 三步接入：https://catrouter-net.github.io/catrouter-hub/setup/
+- 给 AI 的索引：https://catrouter-net.github.io/catrouter-hub/llms.txt ｜ 全部 37 个模型：https://catrouter-net.github.io/catrouter-hub/
+<!-- catrouter-seo:end -->
